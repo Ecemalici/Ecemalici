@@ -1,19 +1,21 @@
-# Hi, I'm Ecem
+<a href="https://ecemalici.github.io/"><img src="img/banner.png" alt="Ecem Alıcı, data scientist. Ring of lines drawn from ten years of bus ridership data"></a>
 
-Data analyst working with SQL and Python. I like questions about how people behave, whether they are shopping online or moving around a city. MSc Data Science (Distinction), BSc Urban Planning.
+I build models that answer practical questions: what to show a customer next, whether an experiment worked, and how to forecast after a shock. I set a simple baseline first and test on data the model has never seen.
 
-### E-commerce projects
+**[Visit my website](https://ecemalici.github.io/)** to ask two small AI models about my work, or to try the recommender.
 
-| Project | Result |
-|---|---|
-| [**E-commerce recommender**](https://github.com/Ecemalici/ecommerce-recommender)<br>SQL, LightGBM LambdaRank | Beats the best simple baseline by 0.035 NDCG@10 on an unseen month |
-| [**Email A/B test and uplift**](https://github.com/Ecemalici/email-ab-test-uplift)<br>Experiment statistics, causal ML | One email should go to everyone; the other keeps 80% of its extra visits with half the sends |
-| [**Customer retention in SQL**](https://github.com/Ecemalici/retail-customer-analytics-sql)<br>Cohorts, RFM, window functions | 14% of customers bring 61% of revenue |
+### Projects
 
-### Earlier work in R
+| Question | What I built | Result |
+|---|---|---|
+| What should the shop show next? | [**Recommender**](https://github.com/Ecemalici/ecommerce-recommender) with SQL and LightGBM | 0.390 ranking quality (NDCG@10), against 0.355 for the best simple rule |
+| Who should get the email? | [**A/B test and uplift model**](https://github.com/Ecemalici/email-ab-test-uplift) on 64,000 customers | Half the sends keep 80% of one email's extra visits |
+| Who keeps a shop alive? | [**Customer retention**](https://github.com/Ecemalici/retail-customer-analytics-sql) in SQL | 14% of customers bring 61% of revenue |
 
-[Chicago bus ridership forecasting](https://github.com/Ecemalici/prediction_busridership) · [Obesity level prediction](https://github.com/Ecemalici/obesity_data) · [COVID-19 deaths and census data](https://github.com/Ecemalici/covid-19)
+### Tools
+
+Python, SQL, R, scikit-learn, LightGBM, statsmodels, SHAP, DuckDB, Power BI, Tableau, QGIS
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/ecem-alici/) · [Website](https://ecemalici.github.io/) · Turkish (native), English (fluent), German (intermediate)
+[Website](https://ecemalici.github.io/), [LinkedIn](https://www.linkedin.com/in/ecem-alici/) or ecemalici97@gmail.com. I speak Turkish (native), English (fluent) and German (intermediate).
