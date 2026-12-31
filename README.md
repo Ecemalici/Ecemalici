@@ -16,4 +16,4 @@ Data analyst working with SQL and Python. I like questions about how people beha
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/ecem-alici/) · [ecemalici.com](https://www.ecemalici.com/) · Turkish (native), English (fluent), German (intermediate)
+[LinkedIn](https://www.linkedin.com/in/ecem-alici/) · [Website](https://ecemalici.github.io/) · Turkish (native), English (fluent), German (intermediate)
